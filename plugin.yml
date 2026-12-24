@@ -1,0 +1,12 @@
+name: MustikAuth
+version: '1.0'
+main: me.mustik.auth.MustikAuth
+api-version: '1.21.11'
+commands:
+  mauth:
+    description: Сброс пароля игрока
+    usage: "/mauth reset <ник>"
+    permission: mustikauth.admin
+permissions:
+  mustikauth.admin:
+    default: op
